@@ -185,10 +185,7 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=CarreraDanny&hide_border=true&area=true&bg_color=0d1117&color=c9d1d9&title_color=22d3ee&line=6366f1&point=22d3ee&area_color=6366f1"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CarreraDanny&hide_border=true&area=true&bg_color=f6f8fa&color=24292f&title_color=0369a1&line=6366f1&point=0369a1&area_color=6366f1" alt="Contribution activity graph"/>
-</picture>
+<img width="100%" src="https://ghchart.rshah.org/6366f1/CarreraDanny" alt="Contribution calendar · Calendario de contribuciones"/>
 
 </div>
 
