@@ -4,14 +4,14 @@
 <img src="./assets/banner.svg" alt="Danny Carrera — Software Developer" width="100%"/>
 
 <a href="https://github.com/CarreraDanny">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=680&lines=Software+Developer;Desarrollador+de+Software;Information+Systems+Engineer;Ingeniero+en+Sistemas+de+Informaci%C3%B3n;Software+Development+%26+Cybersecurity;Desarrollo+de+Software+y+Ciberseguridad;Angular+%C2%B7+Spring+Boot+%C2%B7+Flask+%C2%B7+Node.js" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F97316&center=true&vCenter=true&width=680&lines=Software+Developer;Desarrollador+de+Software;Information+Systems+Engineer;Ingeniero+en+Sistemas+de+Informaci%C3%B3n;Software+Development+%26+Cybersecurity;Desarrollo+de+Software+y+Ciberseguridad;Angular+%C2%B7+Spring+Boot+%C2%B7+Flask+%C2%B7+Node.js" alt="Typing SVG"/>
 </a>
 
 <p>
   <a href="https://www.linkedin.com/in/danny-carrera-263702267/"><img src="https://img.shields.io/badge/LinkedIn-Danny%20Carrera-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"/></a>
   <a href="https://github.com/CarreraDanny"><img src="https://img.shields.io/badge/GitHub-CarreraDanny-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Location-Spain%20%C2%B7%20Espa%C3%B1a-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://komarev.com/ghpvc/?username=CarreraDanny&style=for-the-badge&color=0ea5e9&label=Profile+Views" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Location-Spain%20%C2%B7%20Espa%C3%B1a-44403C?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://komarev.com/ghpvc/?username=CarreraDanny&style=for-the-badge&color=f97316&label=Profile+Views" alt="Profile views"/>
 </p>
 
 <p>🇬🇧 <i>"Software Developer and Information Systems Engineer with a focus on software development and cybersecurity fundamentals. Passionate about programming, automation, and lifelong learning."</i></p>
@@ -80,7 +80,7 @@
 | 🖥️ **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=reactivex&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
 | ⚙️ **Backend & Integration · Backend e integración** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JWT](https://img.shields.io/badge/JWT%20Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![ESB](https://img.shields.io/badge/ESB-475569?style=flat-square) |
 | 🗄️ **Databases · Bases de datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| 🌐 **Distributed Systems · Sistemas distribuidos** | ![ZeroMQ](https://img.shields.io/badge/ZeroMQ-DF0000?style=flat-square) ![Replication](https://img.shields.io/badge/Replication%20%C2%B7%20Replicaci%C3%B3n-0EA5E9?style=flat-square) ![Linearizability](https://img.shields.io/badge/Linearizability%20%C2%B7%20Linealizabilidad-6366F1?style=flat-square) |
+| 🌐 **Distributed Systems · Sistemas distribuidos** | ![ZeroMQ](https://img.shields.io/badge/ZeroMQ-DF0000?style=flat-square) ![Replication](https://img.shields.io/badge/Replication%20%C2%B7%20Replicaci%C3%B3n-57534E?style=flat-square) ![Linearizability](https://img.shields.io/badge/Linearizability%20%C2%B7%20Linealizabilidad-78716C?style=flat-square) |
 | 📊 **Data Science & ML · Ciencia de datos y ML** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Statistical Testing](https://img.shields.io/badge/Statistical%20Testing%20%C2%B7%20Pruebas%20estad%C3%ADsticas-0F766E?style=flat-square) |
 | 🛡️ **Cybersecurity · Ciberseguridad** | ![Phishing Awareness](https://img.shields.io/badge/Phishing%20Awareness%20%C2%B7%20Concienciaci%C3%B3n-B91C1C?style=flat-square&logo=letsencrypt&logoColor=white) ![Role-Based Access](https://img.shields.io/badge/Role--Based%20Access%20%C2%B7%20Control%20por%20roles-334155?style=flat-square) |
 | 🧩 **Methods & Tools · Métodos y herramientas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-0052CC?style=flat-square) |
@@ -168,24 +168,20 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CarreraDanny&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d1d9&ring_color=6366f1"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CarreraDanny&show_icons=true&include_all_commits=true&hide_border=true&bg_color=f6f8fa&title_color=0369a1&icon_color=7c3aed&text_color=24292f&ring_color=6366f1" alt="GitHub stats"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CarreraDanny&theme=github_dark&title_color=f97316&icon_color=fb923c&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&hide_logo=true"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CarreraDanny&theme=github&title_color=c2410c&icon_color=ea580c&text_color=24292f&bg_color=f6f8fa&border_color=d0d7de&hide_logo=true" alt="GitHub stats"/>
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CarreraDanny&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarreraDanny&layout=compact&langs_count=8&hide_border=true&bg_color=f6f8fa&title_color=0369a1&text_color=24292f" alt="Top languages"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CarreraDanny&theme=github_dark&title_color=f97316&icon_color=fb923c&text_color=c9d1d9&bg_color=0d1117&border_color=30363d"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CarreraDanny&theme=github&title_color=c2410c&icon_color=ea580c&text_color=24292f&bg_color=f6f8fa&border_color=d0d7de" alt="Top languages"/>
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CarreraDanny&hide_border=true&background=0d1117&ring=6366f1&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e&stroke=30363d"/>
-  <img src="https://streak-stats.demolab.com?user=CarreraDanny&hide_border=true&background=f6f8fa&ring=6366f1&fire=0369a1&currStreakLabel=0369a1&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a&stroke=d0d7de" alt="GitHub streak"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CarreraDanny&hide_border=true&background=0d1117&ring=f97316&fire=f97316&currStreakLabel=fb923c&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e&stroke=30363d"/>
+  <img src="https://streak-stats.demolab.com?user=CarreraDanny&hide_border=true&background=f6f8fa&ring=ea580c&fire=ea580c&currStreakLabel=c2410c&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a&stroke=d0d7de" alt="GitHub streak"/>
 </picture>
-
-<br/>
-
-<img width="100%" src="https://ghchart.rshah.org/6366f1/CarreraDanny" alt="Contribution calendar · Calendario de contribuciones"/>
 
 </div>
 
@@ -201,6 +197,6 @@
 <a href="https://carreradanny.github.io/PHSHING_JUEGO/"><img src="https://img.shields.io/badge/Phishing%20Game%20%C2%B7%20Juego%20de%20Phishing-B91C1C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Phishing game"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:6366f1,100:8b5cf6&height=110&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:f97316,100:f59e0b&height=110&section=footer" width="100%" alt="footer"/>
 
 </div>
